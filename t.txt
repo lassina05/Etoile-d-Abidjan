@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Hotel etoile d'abidjan</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="hero">
+        <!-- l'en-tête : logo | liens centrés | bouton contact -->
+        <header>
+            <img src="image/icon.png" alt="logo de l'hotel" width="50" height="50">
+            <h1>Étoile d'Abidjan</h1>
+            <p>Votre confort au cœur de Cocody</p>
+            
+            <!--menu-->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        
+            <nav class="nav">
+                <ul>
+                    <li><a class="actif" href="#accueil">Accueil</a></li>
+                    <li><a href="#chambre">Chambres</a></li>
+                    <li><a href="#horaire">Horaires</a></li>
+                    <li><a href="#reservation">Réservation</a></li>
+                </ul>
+                <a class="btn-contact" href="#contact">Contact</a>
+            </nav>
+           
+        </header>
+
+        <section id="accueil">
+            <h2>Bienvenue à l'hôtel Étoile d'Abidjan</h2>
+            <p>Situé à Cocody, Abidjan, l'hôtel Étoile d'Abidjan vous accueille dans un cadre confortable et agréable.
+            Notre établissement propose des chambres adaptées aux voyageurs, familles et professionnels.</p>
+            <a href="#chambre">Découvrir nos chambres</a>
+        </section>
+    </div>
+
+    <main>
+
+        <!-- programmation de chambre -->
+         
+        <section id="chambre">
+            <h2>Nos chambres</h2>
+            <article>
+                <h3>Chambre standard</h3>
+                <img src="/image/kl.jpeg" alt="chambre standard " width="500">
+                <p>une chambre confortable adapté aux sejours cours</p>
+                <p><strong> Capacité :</strong> 2 personnes</p>
+                <p class="prix"><strong> Prix :</strong> 45 000 FCFA / nuit</p>
+                <ul>
+                    <li>WI-FI</li>
+                    <li>Climatisation</li>
+                    <li>television</li>
+                </ul>
+                <a href="#reservation">reserver cette chambre</a>
+            </article>
+
+            <article>
+                <h3>Chambre de luxe</h3>
+                <img src="/image/WhatsApp Image 2026-10-21 at 16.34.19-3.jpeg" alt="chambre de luxe " width="500">
+                <p>une chambre spacoieuse offrant davantage de confort </p>
+                <p><strong> Capacité :</strong> 2 personnes</p>
+                <p class="prix"><strong> Prix :</strong> 70 000 FCFA / nuit</p>
+                <ul>
+                    <li>WI-FI</li>
+                    <li>Climatisation</li>
+                    <li>television</li>
+                    <li>petit dejeuner inclus</li>
+                </ul>
+                <a href="#reservation">reserver cette chambre</a>
+            </article>
+
+            <article>
+                <h3>suite presidentielle</h3>
+                <img src="/image/WhatsApp Image 2026-10-21 at 16.34.19-4.jpeg" alt="suite presidentielle " width="500">
+                <p>une suite spacieuse destinée aux clients recherchant un confort superieur</p>
+                <p><strong> Capacité :</strong> 4 personnes</p>
+                <p class="prix"><strong> Prix :</strong> 150 000 FCFA / nuit</p>
+                <ul>
+                    <li>WI-FI</li>
+                    <li>Climatisation</li>
+                    <li>television</li>
+                    <li>petit dejeuner inclus</li>
+                    <li>Piscine</li>
+                    <li>service en chambre</li>
+                    <li>salle de conference</li>
+                    <li>reception ouverte 24h/24</li>
+                </ul>
+                <a href="#reservation">reserver cette chambre</a>
+            </article>
+        </section>
+        
+        <!-- programmation de horaires  -->
+
+        <section id="horaire" class="fond">
+            <h2>Horaires de nos services</h2>
+
+            <table>
+                <caption> Horaire des principaux services de l'hotel</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">service</th>
+                        <th scope="col">Jour </th>
+                        <th scope="col">Ouverture</th>
+                        <th scope="col">Fermeture</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Restaurant</td>
+                        <td>Tous les jours</td>
+                        <td>07h00</td>
+                        <td>22h00</td>
+                    </tr>
+                    <tr>
+                        <td>piscine</td>
+                        <td>Tous les jours</td>
+                        <td>08h00</td>
+                        <td>20h00</td>
+                    </tr>
+                    <tr>
+                        <td>Reception</td>
+                        <td>Tous les jours</td>
+                        <td>00h00</td>
+                        <td>23h59</td>
+                    </tr>
+                    <tr>
+                        <td>salle de conference</td>
+                        <td>lundi-samedi</td>
+                        <td>08h00</td>
+                        <td>18h00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- formulaire de reservation -->
+        <section id="reservation">
+            <h2>Demande de reservation</h2>
+
+            <form>
+                <fieldset>
+                    <legend>information personnelle</legend>
+                    <p>
+                        <label for="nom">nom :</label>
+                        <input type="text" name="nom" id="nom" placeholder="votre nom" required>
+                    </p>
+                    <p>
+                        <label for="prenom">prenom :</label>
+                        <input type="text" name="prenom" id="prenom" placeholder="votre prenom" required>
+                    </p>
+                    <p>
+                        <label for="email">email :</label>
+                        <input type="email" name="email" id="eamil" placeholder="Exemple@gmail.com" required>
+                    </p>
+                    <p>
+                        <label for="tel">Telephone :</label>
+                        <input type="tel" name="tel" id="tel" placeholder="XXXXXXXXXX" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Information du sejours</legend>
+                    <p>
+                        <label for="arrivee">Date d'arrivée</label>
+                        <input type="date" id="arrivee" name="arrivee" required>
+                    </p>
+                    <p>
+                        <label for="depart">Date de depart</label>
+                        <input type="date" id="depart" name="depart" required>
+                    </p>
+                    <p>
+                        <label for="adulte">nombre d'adulte</label>
+                        <input type="number" id="adulte" name="adulte" min="1" value="1" required>
+                    </p>
+                    <p>
+                        <label for="enfant">nombre d'enfant</label>
+                        <input type="number" id="enfant" name="enfant" min="0" value="0" required>
+                    </p>
+                    <p>
+                        <label for="chambre">Type de chambre</label>
+                        <select name="chambre" id="chambre" required>
+                            <option value="">selectionner une chambre</option>
+                            <option value="standard">chambre standard</option>
+                            <option value="deluxe">chambre de luxe</option>
+                            <option value="suite">la suite presidentielle</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>informations supplementaires</legend>
+                    <p>
+                        <label for="message">Votre message</label>
+                        <textarea name="message" id="message" rows="5" cols="30" placeholder="indiquez votre demande particulière"></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">envoyer la demande</button>
+                <button type="reset" class="reset">supprimer la demande</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+
+            <address>
+                <p>
+                    Hôtel Etoile d'Abidjan <br>
+                    Côte d'Ivoire, <br>
+                    Abidjan, Cocody
+                </p>
+                <p>
+                    Telephone : 
+                    <a href="tel:+2250566302381"> 05 66 30 23 81</a>
+                </p>
+                <p>
+                    Email : 
+                    <a href="mailto:josephemmanuelassiman@gmail.com">josephemmanuelassiman@gmail.com</a>
+                </p>
+            </address>
+        </section>
+    </main>
+    
+    <!-- pied de page -->
+    <footer>
+        <p>
+            &copy; 2026 Hotel Etoile d'abidjan - Tous droit réservé
+        </p>
+        <a href="#accueil">retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>
